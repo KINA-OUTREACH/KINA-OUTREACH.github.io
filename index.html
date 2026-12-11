@@ -136,52 +136,12 @@
 
 <p id="statusMessage"></p>
 
-<script>
-    const scriptURL = "https://script.google.com/macros/s/AKfycbywYUpGbG84JJIdV4vMnFKIFr7E0AaCpPEOXiJNEcR2kxE2eK2eeXDSrfoxe9XMrhfc/exec";
-    const form = document.getElementById("kinaForm");
-    const statusMessage = document.getElementById("statusMessage");
-    const submitBtn = document.getElementById("submitBtn");
-
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      submitBtn.disabled = true;
-      statusMessage.style.color = "#333";
-      statusMessage.textContent = "Submitting your registration...";
-
-      const formData = new URLSearchParams(new FormData(form));
-
-      fetch(scriptURL, {
-        method: "POST",
-        mode: "no-cors",
-        body: formData
-      })
-        .then(() => {
-          statusMessage.style.color = "green";
-          statusMessage.textContent = "Registration submitted successfully! God bless you.";
-          form.reset();
-          submitBtn.disabled = false;
-        })
-        .catch((error) => {
-          statusMessage.style.color = "red";
-          statusMessage.textContent = "Error submitting registration. Please check your internet and try again.";
-          submitBtn.disabled = false;
-          console.error("Error!", error.message);
-        });
-    });
-  </script>
+<script src="js/script.js"></script>
 
  </main>
  </div>
  <footer>
  <p>&copy; KINGDOM ADVANCE OUTREACH</p>
  </footer>
-
-
-
-
-
-
-
-
 </body>
 </html>
