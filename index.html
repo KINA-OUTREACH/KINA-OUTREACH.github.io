@@ -13,7 +13,7 @@
  <script src="js/script.js" defer></script>
  </header>
  <!-- Add navigation here. -->
- <div class="container">
+ <div class="layout-wrapper">
  <aside class="sidebar">
  <h2 >EVENT INFOMATION</h2>
  <p><b>20TH-28TH FEBRUARY,2027</p>
@@ -29,39 +29,39 @@
 
    <p> <h3> <u>PERSONAL INFORMATION AND CONTACT DETAILS</u></h3></p>
  <form id="kinaForm">
- <label for="fullName">Full Name</label>
- <input type="text" id="fullName" name="fullName" required>
+ <p><label for="fullName">Full Name<strong style="color: red;">*</strong></label>
+ <input type="text" id="fullName" name="fullName"placeholder="---Enter your full name----" required></p>
 
  <!-- Add the remaining registration fields here. -->
- <p><label for="gender">Status</label>
+ <p><label for="gender">Status<strong style="color: red;">*</strong></label>
  <select name="gender" id="gender" required>
    <option value="">--Please select your gender--</option>
    <option value="Male">Male</option>
    <option value="Female">Female</option>
 </select> </p>
 
-<p><label for="whatsapp">WhatsApp Contact Number</label>
- <input type="tel" id="whatsapp" name="whatsapp" required></p>
+<p><label for="whatsapp">WhatsApp Contact Number<strong style="color: red;">*</strong></label>
+ <input type="tel" id="whatsapp" name="whatsapp"placeholder="eg.'0xxxxxxxxx'" required></p>
 
  <p><label for="phone1">Other Contact Details</label>
- <input type="tel" id="phone1" name="phone1"> </p>
+ <input type="tel" id="phone1" name="phone1" placeholder="Enter any additional contact here..."> </p>
 
-<p><label for="profession">PROFESSION/OCCUPATION/CAREER</label>
- <input type="text" id="profession" name="profession" required></p>
+<p><label for="profession">PROFESSION/OCCUPATION/CAREER<strong style="color: red;">*</strong></label>
+ <input type="text" id="profession" name="profession" placeholder="Enter your profession/occupation or career" required></p>
 
- <p><label for="ifstudent">Programme of Study if student</label><br>
- <input type="text" id="ifstudent" name="ifstudent" required></p>
+ <p><label for="ifstudent">Programme of Study (if student)</label><br>
+ <input type="text" id="ifstudent" name="ifstudent"placeholder="Enter your programme of study here..."></p>
 
- <p><label for="languages">Language(s) spoken</label><br>
+ <p><label for="languages">Language(s) spoken<strong style="color: red;">*</strong></label><br>
  <textarea id="languages" name="languages" rows="8" cols="40"  placeholder="list your languages..." required></textarea></p><br>
 
  
  <h3
  ><u>SPIRITUAL BACKGROUND & OUTREACH INVOLVEMENT</u></h3>
-<p><label for="church">Name of your church/Denomination</label>
- <input type="text" id="church" name="church" required></p>
+<p><label for="church">Name of your church/Denomination<strong style="color: red;">*</strong></label>
+ <input type="text" id="church" name="church" placeholder="Enter church/denomination here..." required></p>
 
- <p><label for="role">Role or Department of Service in your local church</label><br>
+ <p><label for="role">Role or Department of Service in your local church<strong style="color: red;">*</strong></label><br>
  <select name="role" id="role" required>
    <option value="">--Please select your role/department--</option>
    <option value="Transport">Transport</option>
@@ -78,23 +78,23 @@
 
 
 <p>
-  <p><label for="yn">Have you particpated in any previous KINA Outreach</label><br>
+  <p><label for="yn">Have you particpated in any previous KINA Outreach<strong style="color: red;">*</strong></label><br>
  <select name="yn" id="yn" required>
    <option value="">...please select an option</option>
    <option value="Yes">Yes</option>
    <option value="No">No</option></select></p>
 
     <p><label for="participated">if yes, when was the last time you in a KINA Outreach programme within the past 11 years</label><br>
- <textarea id="particicpated" name="participated" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." ></textarea></p>
+ <textarea id="particicpated" name="participated" rows="8" cols="40"  placeholder="Enter your last participation here..." ></textarea></p>
 
- <p><label for="baptism">Have you been baptized in the Holy Spirit, with the evidence of speaking in tongues?</label><br>
+ <p><label for="baptism">Have you been baptized in the Holy Spirit, with the evidence of speaking in tongues?<strong style="color: red;">*</strong></label><br>
  <select name="baptism" id="baptism" required>
    <option value="">--please select an option--</option>
    <option value="Yes">Yes</option>
    <option value="No">No</option></select></p>
 
  <P><h3> <u>HEALTH, SAFETY & EMERGENCY INFORMATION</u></h3></P>
- <p><label for="yeno">Do you have any medical condition we should be aware of?</label><br>
+ <p><label for="yeno">Do you have any medical condition we should be aware of?<strong style="color: red;">*</strong></label><br>
 <select name="yeno" id="yeno" required>
    <option value="">--please select an option--</option>
    <option value="Yes">Yes</option>
@@ -103,7 +103,7 @@
    <p><label for="medical">If yes, Kindly specify</label><br>
  <textarea id="medical" name="medical" rows="8" cols="40"  placeholder="State your conditions..." ></textarea></p>
 
-<p><label for="yesno">Do you have any food allergies we should be aware of?</label><br>
+<p><label for="yesno">Do you have any food allergies we should be aware of?<strong style="color: red;">*</strong></label><br>
   <select name="yesno" id="yesno" required>
    <option value="">---please select an option---</option>
    <option value="Yes">Yes</option>
@@ -112,17 +112,17 @@
    <p><label for="allergies">If yes, Kindly specify</label><br>
  <textarea id="allergies" name="allergies" rows="8" cols="40"  placeholder="What are your food allergies..." ></textarea></p>
 
- <p></p> <label for="emergencyname">Name of emergency contact person</label>
- <input type="text" id="emergencyname" name="emergencyname" required></p>
+ <p></p> <label for="emergencyname">Name of emergency contact person<strong style="color: red;">*</strong></label>
+ <input type="text" id="emergencyname" name="emergencyname" placeholder="Enter his/her name here... "required></p>
 
-<p><label for="emergencyphone">Contact Details of Emergency Contact Person</label>
- <input type="tel" id="emergencyphone" name="emergencyphone" required> </p>
+<p><label for="emergencyphone">Contact Details of Emergency Contact Person<strong style="color: red;">*</strong></label>
+ <input type="tel" id="emergencyphone" name="emergencyphone" placeholder="Enter contact here..." required> </p>
 
- <p></p> <label for="location">From which location will you be boarding the bus on the day of departure for the outreach?</label>
- <input type="text" id="location" name="location" required></p>
+ <p></p> <label for="location">From which location will you be boarding the bus on the day of departure for the outreach?<strong style="color: red;">*</strong></label>
+ <input type="text" id="location" name="location" placeholder="eg. Kumasi, Accra, Enchi,etc..." required></p>
 
- <p><label for="message">State your expectations</label><br>
- <textarea id="message" name="message" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." ></textarea></p>
+ <p><label for="message">State your expectations <strong style="color: red;">*</strong></label><br>
+ <textarea id="message" name="message" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." required ></textarea></p>
 
 
 

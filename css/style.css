@@ -5,24 +5,29 @@ body {
  background: #f4f4f4;
  color: #20252a;
 }
+
+input,
+textarea,
+select{
+    width:100%;
+    max-width: 100%;
+    min-width: 0;
+}
 header, footer {
  width: auto;   
  padding: 1rem;
  text-align: center;
  background: #2c3e50;
  color: white;
+ 
 }
 
-main{
-    display: block;
-    grid-template-columns: 120px 1fr;
-    gap: 8px;
-    max-width: auto;
-    align-items: left;
-    padding: 8px;
-    box-sizing: border-box;
+header img{
+    max-height: 300px;
     width: auto;
- }
+}
+
+
 
 nav ul {
  display: flex;
@@ -33,11 +38,33 @@ nav ul {
  margin: 0;
  padding: 0.75rem;
 }
-.container { display: flex; gap: 1rem; padding: 1rem; }
-.sidebar { flex: 1; padding: 1rem; background: #e5e7eb }
-main { flex: 3; min-width: 0; padding: 1rem; background: rgb(243, 255, 253); }
-img { max-width: 100%; height: auto; }
-@media (max-width: 650px) {
- .container { flex-direction: column; }
+.layout-wrapper { 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 10px;
 }
+aside{
+    width: 35%;
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    overflow: hidden;
 
+}
+main{
+    width: 65%;
+    min-width: 0;
+    overflow-wrap: break-word;
+    background: rgb(243, 255, 253);
+    flex: 1;
+}
+img { max-width: 100%; height: auto; }
+
+@media(max-width: 600px){
+    aside{
+        font-size: 14px;
+        padding: 6px;
+    }
+}
