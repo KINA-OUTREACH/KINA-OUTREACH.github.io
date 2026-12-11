@@ -1,7 +1,7 @@
-const registrationForm = document.getElementById("regForm");
-const nameInput = document.getElementById("name");
-const registrationStatus = document.getElementById("registrationStatus");
-registrationForm.addEventListener("submit", (event) => {
+const registrationForm = document.getElementById("kinaForm");
+const nameInput = document.getElementById("fullName");
+const registrationStatus = document.getElementById("statusMessage");
+registrationForm.addEventListener("register", (event) => {
  event.preventDefault();
  const fullname = nameInput.value.trim();
  if (fullname === "") {
@@ -10,7 +10,7 @@ registrationForm.addEventListener("submit", (event) => {
  return;
  }
  registrationStatus.textContent =
- `Thank you, ${fullname}. Your form passed the demo validation.`;
+'Registration submitted successfully! God bless you.'
 });
 registrationForm.addEventListener("reset", () => {
  registrationStatus.textContent = "";

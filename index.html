@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
  <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>KINGDOM ADVANCE OUTREACH | Registration</title>
  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
  <header>
-<img src="image/IMG_1443.jpg" alt="h2h" width="800">
+<img src="image/IMG-20261209-WA0145.jpg" alt="h2h"  style="max-width: 100%; height:50%;" >
  <h1>REGISTRATION PORTAL</h1>
  <script src="js/script.js" defer></script>
  </header>
@@ -16,22 +16,22 @@
  <div class="container">
  <aside class="sidebar">
  <h2 >EVENT INFOMATION</h2>
- <p>20TH-28TH FEBRUARY,2027</p>
+ <p><b>20TH-28TH FEBRUARY,2027</p>
  <p>KINGDOM ADVANCE OUTREACH</p>
- <p>IN COLLABORATION WITH</p>
- <p>ENCHI AREA</p>
- <img src="image\IMG_0987.jpg" alt="KINA">
+ <p>IN COLLABORATION WITH</b></p>
+ <p>THE CHURCH OF PENTECOST-ENCHI AREA</p>
+ <p><img src="image/IMG-20261209-WA0144.jpg" alt="KINA" style="max-width: 100%; height: auto;"></p>
+  <p><img src="image/IMG-20261209-WA0143.jpg" alt="KINA" style="max-width: 100%; height: auto;"></p>
+
  </aside>
  <main>
 
 
-   <p> <h3> <u>PERSONAL DETAILS INFORMATION AND CONTACT</u></h3></p>
+   <p> <h3> <u>PERSONAL INFORMATION AND CONTACT DETAILS</u></h3></p>
  <form id="kinaForm">
  <label for="fullName">Full Name</label>
- <input type="text" id="fullName" name="fullname" required>
+ <input type="text" id="fullName" name="fullName" required>
 
- <p><label for="email">Email</label>
-  <input type="email" id="email" placeholder="Email Address"required></p>
  <!-- Add the remaining registration fields here. -->
  <p><label for="gender">Status</label>
  <select name="gender" id="gender" required>
@@ -41,23 +41,27 @@
 </select> </p>
 
 <p><label for="whatsapp">WhatsApp Contact Number</label>
- <input type="tel" id="whatsapp" name="phone number" required></p>
+ <input type="tel" id="whatsapp" name="whatsapp" required></p>
 
  <p><label for="phone1">Other Contact Details</label>
- <input type="tel" id="phone1" name="phone number"> </p>
+ <input type="tel" id="phone1" name="phone1"> </p>
 
 <p><label for="profession">PROFESSION/OCCUPATION/CAREER</label>
  <input type="text" id="profession" name="profession" required></p>
 
- <p><label for="languages">Language(s) spoken</label>
- <input type="text" id="languages" name="languages" required></p>
+ <p><label for="ifstudent">Programme of Study if student</label><br>
+ <input type="text" id="ifstudent" name="ifstudent" required></p>
+
+ <p><label for="languages">Language(s) spoken</label><br>
+ <textarea id="languages" name="languages" rows="8" cols="40"  placeholder="list your languages..." required></textarea></p><br>
+
  
  <h3
  ><u>SPIRITUAL BACKGROUND & OUTREACH INVOLVEMENT</u></h3>
 <p><label for="church">Name of your church/Denomination</label>
  <input type="text" id="church" name="church" required></p>
 
- <p><label for="role">Role or Department of Service in your local church</label>
+ <p><label for="role">Role or Department of Service in your local church</label><br>
  <select name="role" id="role" required>
    <option value="">--Please select your role/department--</option>
    <option value="Transport">Transport</option>
@@ -69,26 +73,39 @@
    <option value="Others">Others</option>
  </select></p>
 
+  <p><label for="others">Others</label><br>
+ <textarea id="others" name="others" rows="8" cols="40"  placeholder="state your role if not shown..." ></textarea></p>
+
+
 <p>
- <select name="y/n" id="y/n" required>
-   <option value="">--Have you particpated in any previous KINA Outreach--</option>
+  <p><label for="yn">Have you particpated in any previous KINA Outreach</label><br>
+ <select name="yn" id="yn" required>
+   <option value="">...please select an option</option>
    <option value="Yes">Yes</option>
    <option value="No">No</option></select></p>
 
-   <p><label for="message">State your expectations</label><br>
- <textarea id="message" name="message" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." ></textarea></p>
+    <p><label for="participated">if yes, when was the last time you in a KINA Outreach programme within the past 11 years</label><br>
+ <textarea id="particicpated" name="participated" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." ></textarea></p>
 
- <h3> <u>HEALTH, SAFETY & EMERGENCY INFORMATION</u></h3>
-<select name="ye/no" id="ye/no" required>
-   <option value="">--Do you have any medical condition we should be aware of?--</option>
+ <p><label for="baptism">Have you been baptized in the Holy Spirit, with the evidence of speaking in tongues?</label><br>
+ <select name="baptism" id="baptism" required>
+   <option value="">--please select an option--</option>
+   <option value="Yes">Yes</option>
+   <option value="No">No</option></select></p>
+
+ <P><h3> <u>HEALTH, SAFETY & EMERGENCY INFORMATION</u></h3></P>
+ <p><label for="yeno">Do you have any medical condition we should be aware of?</label><br>
+<select name="yeno" id="yeno" required>
+   <option value="">--please select an option--</option>
    <option value="Yes">Yes</option>
    <option value="No">No</option></select></p>
 
    <p><label for="medical">If yes, Kindly specify</label><br>
  <textarea id="medical" name="medical" rows="8" cols="40"  placeholder="State your conditions..." ></textarea></p>
 
-<select name="yes/no" id="yes/no" required>
-   <option value="">--Do you have any food allergies we should be aware of?--</option>
+<p><label for="yesno">Do you have any food allergies we should be aware of?</label><br>
+  <select name="yesno" id="yesno" required>
+   <option value="">---please select an option---</option>
    <option value="Yes">Yes</option>
    <option value="No">No</option></select></p>
 
@@ -104,14 +121,55 @@
  <p></p> <label for="location">From which location will you be boarding the bus on the day of departure for the outreach?</label>
  <input type="text" id="location" name="location" required></p>
 
+ <p><label for="message">State your expectations</label><br>
+ <textarea id="message" name="message" rows="8" cols="40"  placeholder="What are your expectations for this Outreach..." ></textarea></p>
 
 
 
- <button type="submit" >proceed to payment</button>
+
+
+ <button type="submit" id="submitBtn">submit</button>
  <button type="reset">Clear</button>
- <p id="registrationStatus" role="status"></p>
+ 
 
 </form>
+
+<p id="statusMessage"></p>
+
+<script>
+    const scriptURL = "https://script.google.com/macros/s/AKfycbywYUpGbG84JJIdV4vMnFKIFr7E0AaCpPEOXiJNEcR2kxE2eK2eeXDSrfoxe9XMrhfc/exec";
+    const form = document.getElementById("kinaForm");
+    const statusMessage = document.getElementById("statusMessage");
+    const submitBtn = document.getElementById("submitBtn");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      statusMessage.style.color = "#333";
+      statusMessage.textContent = "Submitting your registration...";
+
+      const formData = new URLSearchParams(new FormData(form));
+
+      fetch(scriptURL, {
+        method: "POST",
+        mode: "no-cors",
+        body: formData
+      })
+        .then(() => {
+          statusMessage.style.color = "green";
+          statusMessage.textContent = "Registration submitted successfully! God bless you.";
+          form.reset();
+          submitBtn.disabled = false;
+        })
+        .catch((error) => {
+          statusMessage.style.color = "red";
+          statusMessage.textContent = "Error submitting registration. Please check your internet and try again.";
+          submitBtn.disabled = false;
+          console.error("Error!", error.message);
+        });
+    });
+  </script>
+
  </main>
  </div>
  <footer>
@@ -119,102 +177,6 @@
  </footer>
 
 
-<script src="https://js.paystack.co/v1/inline.js"></script>
-
-<script>
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbywYUpGbG84JJIdV4vMnFKIFr7E0AaCpPEOXiJNEcR2kxE2eK2eeXDSrfoxe9XMrhfc/exec';
-
-document.getElementById('kinaForm').addEventListener('submit', function(e) {
-e.preventDefault();
-
-const val = (id) => document.getElementById(id)?.value.trim() || 'N/A';
-const statusEl = document.getElementById('registrationStatus');
-const amountGHS = 50;
-
-const formData = {
-fullName: val('fullName'),
-email: val('email'),
-
-gender: val('gender'),
-whatsapp: val('whatsapp'),
-programme: val('programme'),
-otherContact: val('phone1'),
-profession: val('profession'),
-languages: val('languages'),
-church: val('church'),
-role: val('role'),
-previousKina: val('y/n'),
-expectations: val('message'),
-hasMedical: val('ye/no'),
-medicalDetails: val('medical'),
-hasAllergies: val('yes/no'),
-allergyDetails: val('allergies'),
-emergencyName: val('emergencyname'),
-emergencyPhone: val('emergencyphone'),
-boardingLocation: val('location'),
-amountPaid: amountGHS
-};
-
-const handler = PaystackPop.setup({
-
-key: 'pk_live_8afcfae72843598336094a367e450a12633a0823',
-email: formData.email,
-amount: amountGHS * 100,
-currency: 'GHS',
-metadata: {
-custom_fields: [
-{ display_name: "Full Name", variable_name: "full_name", value: formData.fullName },
-{ display_name: "Gender", variable_name: "gender", value: formData.gender },
-{ display_name: "WhatsApp Number", variable_name: "whatsapp_number", value: formData.whatsapp },
-{ display_name: "Other Contact", variable_name: "other_contact", value: formData.otherContact },
-{ display_name: "Profession", variable_name: "profession", value: formData.profession },
-{ display_name: "Languages Spoken", 
-
-variable_name: "languages_spoken", value: formData.languages },
-{ display_name: "Church/Denomination", variable_name: "church_denomination", value: formData.church },
-{ display_name: "Church Role", variable_name: "church_role", value: formData.role },
-{ display_name: "Previous KINA?", variable_name: "previous_kina", value: formData.previousKina },
-{ display_name: "Expectations", variable_name: "expectations", value: formData.expectations },
-{ display_name: "Medical Condition?", variable_name: "has_medical_condition", value: formData.hasMedical },
-{ display_name: "Medical Details", variable_name: "medical_details", value: formData.medicalDetails },
-{ display_name: "Food Allergies?", variable_name: "has_food_allergies", value: 
-
-formData.hasAllergies },
-{ display_name: "Allergy Details", variable_name: "allergy_details", value: formData.allergyDetails },
-{ display_name: "Emergency Contact Name", variable_name: "emergency_name", value: formData.emergencyName },
-{ display_name: "Emergency Contact Phone", variable_name: "emergency_phone", value: formData.emergencyPhone },
-{ display_name: "Boarding Location", variable_name: "boarding_location", value: formData.boardingLocation }
-]
-},
-callback: function(response) {
-statusEl.textContent = 'Payment successful! Saving your registration...';
-formData.reference = response.reference;
-
-fetch(GOOGLE_SCRIPT_URL, {
-
-method: 'POST',
-mode: 'no-cors',
-headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-body: JSON.stringify(formData)
-})
-.then(() => {
-statusEl.textContent = 'Registration complete! Reference: ' + response.reference;
-alert('Registration & Payment Successful! Reference: ' + response.reference);
-document.getElementById('kinaForm').reset();
-})
-.catch(() => {
-statusEl.textContent = 'Payment succeeded (Ref: ' + response.reference + '), but saving failed. Please contact support with your reference.';
-});
-},
-onClose: function() {
-
-statusEl.textContent = 'Payment window closed. Your registration is not complete until payment is made.';
-}
-});
-
-handler.openIframe();
-});
-</script>
 
 
 
